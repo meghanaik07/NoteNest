@@ -1,0 +1,36 @@
+[
+  {
+    "id": "1",
+    "title": "my first note",
+    "content": "Testing my NoteNest application.",
+    "tags": [
+      "college"
+    ],
+    "colour": "#dce9ff",
+    "pinned": false,
+    "createdAt": "2026-12-11T17:37:37.049Z"
+  },
+  {
+    "id": "2",
+    "title": "2nd",
+    "content": "# My Shopping List\n\n- Milk\n- Bread\n- Apples\n\n**Important:** Buy everything today.",
+    "tags": [
+      "ideas"
+    ],
+    "colour": "#f9dce7",
+    "pinned": true,
+    "createdAt": "2026-12-11T17:38:23.723Z"
+  },
+  {
+    "id": "561ca103-7ebd-4aa4-af2e-03a5dcebd099",
+    "title": "Verification Test Note",
+    "content": "# Groceries\n- milk\n**Important** <script>window.__xss=true</script><img src=x onerror=\"window.__xss=true\">",
+    "tags": [
+      "verify",
+      "groceries"
+    ],
+    "colour": "#dce9ff",
+    "pinned": true,
+    "createdAt": "2026-12-11T18:39:49.638Z"
+  }
+]
